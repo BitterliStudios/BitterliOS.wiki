@@ -12,6 +12,7 @@ To have a semi-operational windows 98 clone site to house my works and social li
 
 ## Planned features
 - Add more media files for users to play back.
+- Change the shtml error files (404, 401, 502...).
 - Add screen savers.
 - Add more themes.
 - Add items to the start menu.
