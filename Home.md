@@ -27,6 +27,7 @@ When my friend, Momin, showed me poolside, I knew I wanted to make something lik
 ## Credits
 I tried my best to include credits throughout each piece of media. Most memes are from my friend Momon (or Momo).
 
+- Windows 98 Cursor: http://www.rw-designer.com/cursor-set/w98-3dcursors
 - clouds.jpg: https://cutewallpaper.org/21/windows-98-clouds-wallpaper/Windows-98-Plus-Wallpapers-57+-images-.jpg
 - desert-mountain.jpg: https://wallpaperaccess.com/download/minimalist-purple-1216660
 - forest.jpg: https://wallpaperaccess.com/download/minimalist-purple-837256
